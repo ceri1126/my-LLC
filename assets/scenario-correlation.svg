@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" fill="#0B1320"/>
+  <path d="M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M40 0V220M80 0V220M120 0V220M160 0V220M200 0V220M240 0V220M280 0V220M320 0V220M360 0V220" stroke="#1E293B" stroke-width="0.6"/>
+  <text x="16" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">PHYSICAL TEST VS. FEA CORRELATION OVERLAY</text>
+
+  <!-- Chart Axes -->
+  <g transform="translate(46, 46)">
+    <line x1="0" y1="136" x2="316" y2="136" stroke="#64748B" stroke-width="1.2"/>
+    <line x1="0" y1="136" x2="0" y2="0" stroke="#64748B" stroke-width="1.2"/>
+    <text x="108" y="152" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8">FREQUENCY [Hz] / TIME [ms]</text>
+
+    <!-- Initial Uncorrelated FEA Curve (Shifted Peak) -->
+    <path d="M0 124 Q85 118 118 28 Q145 110 210 112 Q255 112 310 126" stroke="#475569" stroke-width="1.4" stroke-dasharray="4 3" fill="none"/>
+
+    <!-- Physical Lab Sensor Data Curve -->
+    <path d="M0 125 Q110 120 156 34 Q188 106 236 108 Q272 110 310 125" stroke="#F59E0B" stroke-width="2" fill="none"/>
+
+    <!-- Calibrated / Updated FEA Curve (Aligned with Test) -->
+    <path d="M0 124 Q108 119 156 38 Q190 107 236 110 Q272 112 310 124" stroke="#38BDF8" stroke-width="1.8" fill="none"/>
+
+    <!-- Peak Shift Annotation -->
+    <line x1="118" y1="28" x2="156" y2="34" stroke="#EF4444" stroke-width="1.2"/>
+    <polygon points="150,30 156,34 149,37" fill="#EF4444"/>
+    <text x="164" y="24" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="8">STIFFNESS / BOUNDARY CALIBRATION</text>
+
+    <!-- Legend -->
+    <g transform="translate(192, 54)">
+      <rect x="0" y="0" width="124" height="52" rx="3" fill="#090D16" stroke="#1E293B"/>
+      <line x1="8" y1="14" x2="24" y2="14" stroke="#F59E0B" stroke-width="2"/>
+      <text x="30" y="17" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="8">LAB SENSOR DATA</text>
+      <line x1="8" y1="28" x2="24" y2="28" stroke="#38BDF8" stroke-width="1.8"/>
+      <text x="30" y="31" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="8">CALIBRATED FEA</text>
+      <line x1="8" y1="42" x2="24" y2="42" stroke="#475569" stroke-width="1.4" stroke-dasharray="3 2"/>
+      <text x="30" y="45" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8">INITIAL MODEL</text>
+    </g>
+  </g>
+</svg>

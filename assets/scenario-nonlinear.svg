@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" fill="#0B1320"/>
+  <path d="M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M40 0V220M80 0V220M120 0V220M160 0V220M200 0V220M240 0V220M280 0V220M320 0V220M360 0V220" stroke="#1E293B" stroke-width="0.6"/>
+  <text x="16" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">NONLINEAR BUCKLING &amp; LOAD-DISPLACEMENT RESPONSE</text>
+
+  <!-- Left Side: Buckling Mode Shape -->
+  <line x1="78" y1="54" x2="78" y2="180" stroke="#475569" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M78 54 C108 92, 48 140, 78 180" stroke="#38BDF8" stroke-width="2" fill="none"/>
+  <path d="M78 40V52" stroke="#F59E0B" stroke-width="2"/>
+  <polygon points="74,50 82,50 78,56" fill="#F59E0B"/>
+  <circle cx="88" cy="96" r="4" fill="#EF4444"/>
+  <text x="36" y="196" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8">POST-BUCKLING</text>
+
+  <!-- Right Side: Nonlinear Equilibrium Path (F vs Displacement) -->
+  <g transform="translate(155, 48)">
+    <!-- Axes -->
+    <line x1="0" y1="130" x2="215" y2="130" stroke="#64748B" stroke-width="1.2"/>
+    <line x1="0" y1="130" x2="0" y2="0" stroke="#64748B" stroke-width="1.2"/>
+    <text x="148" y="145" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8">DISPLACEMENT δ</text>
+    <text x="6" y="10" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8">LOAD F</text>
+
+    <!-- Linear Stiffness Reference -->
+    <line x1="0" y1="130" x2="120" y2="10" stroke="#475569" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="122" y="16" fill="#64748B" font-family="ui-monospace, monospace" font-size="7.5">LINEAR ELASTIC</text>
+
+    <!-- Nonlinear Buckling / Snap-Through Path -->
+    <path d="M0 130 Q55 58 88 46 Q116 36 142 82 Q165 112 204 72" stroke="#38BDF8" stroke-width="2" fill="none"/>
+
+    <!-- Critical Bifurcation Point -->
+    <circle cx="96" cy="44" r="4.5" fill="#EF4444"/>
+    <line x1="0" y1="44" x2="96" y2="44" stroke="#EF4444" stroke-width="0.9" stroke-dasharray="2 2"/>
+    <text x="104" y="42" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="8.5">CRITICAL LOAD P_cr</text>
+  </g>
+</svg>

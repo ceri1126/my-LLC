@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" fill="#0B1320"/>
+  <path d="M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M40 0V220M80 0V220M120 0V220M160 0V220M200 0V220M240 0V220M280 0V220M320 0V220M360 0V220" stroke="#1E293B" stroke-width="0.6"/>
+  <text x="16" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">RACK SEISMIC &amp; LATERAL SWAY MODE [EXAGGERATED]</text>
+
+  <!-- Ground Anchor Datum Line -->
+  <line x1="70" y1="194" x2="330" y2="194" stroke="#475569" stroke-width="1.5"/>
+  <path d="M90 194l-6 6M102 194l-6 6M114 194l-6 6M286 194l-6 6M298 194l-6 6M310 194l-6 6" stroke="#475569" stroke-width="1"/>
+
+  <!-- Undeformed Rack Frame (Dashed Reference) -->
+  <rect x="135" y="42" width="110" height="152" stroke="#475569" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="135" y1="80" x2="245" y2="80" stroke="#334155" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <line x1="135" y1="118" x2="245" y2="118" stroke="#334155" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <line x1="135" y1="156" x2="245" y2="156" stroke="#334155" stroke-width="0.8" stroke-dasharray="3 3"/>
+
+  <!-- Deformed Rack Lateral Sway Frame -->
+  <polygon points="154,42 264,42 245,194 135,194" fill="#0EA5E9" fill-opacity="0.08" stroke="#38BDF8" stroke-width="1.6"/>
+  <!-- Cross-bracing Members -->
+  <line x1="135" y1="194" x2="255" y2="118" stroke="#38BDF8" stroke-width="1.1"/>
+  <line x1="245" y1="194" x2="145" y2="118" stroke="#38BDF8" stroke-width="1.1"/>
+  <line x1="145" y1="118" x2="264" y2="42" stroke="#38BDF8" stroke-width="1.1"/>
+  <line x1="255" y1="118" x2="154" y2="42" stroke="#38BDF8" stroke-width="1.1"/>
+
+  <!-- Seismic Lateral Acceleration Input Vector -->
+  <path d="M72 72H134" stroke="#F59E0B" stroke-width="2"/>
+  <polygon points="134,68 144,72 134,76" fill="#F59E0B"/>
+  <text x="20" y="64" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="9">SEISMIC / SHOCK</text>
+
+  <!-- Base Anchor Shear/Uplift Critical Corner -->
+  <circle cx="135" cy="194" r="5" fill="#EF4444" fill-opacity="0.3" stroke="#EF4444" stroke-width="1.5"/>
+  <circle cx="245" cy="194" r="5" fill="#EF4444" fill-opacity="0.3" stroke="#EF4444" stroke-width="1.5"/>
+  <line x1="245" y1="194" x2="290" y2="168" stroke="#EF4444" stroke-width="1"/>
+  <text x="294" y="164" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="8.5">BASE ANCHOR</text>
+  <text x="294" y="175" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="8.5">SHEAR / UPLIFT</text>
+
+  <!-- Top Drift Indicator -->
+  <line x1="245" y1="34" x2="264" y2="34" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="270" y="38" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="8.5">LATERAL DRIFT δ</text>
+</svg>

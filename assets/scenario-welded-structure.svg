@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" fill="#0B1320"/>
+  <path d="M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M40 0V220M80 0V220M120 0V220M160 0V220M200 0V220M240 0V220M280 0V220M320 0V220M360 0V220" stroke="#1E293B" stroke-width="0.6"/>
+  <text x="16" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">FILLET WELDED T-JOINT // HOT-SPOT STRUCTURAL STRESS</text>
+
+  <!-- Base Plate -->
+  <rect x="65" y="150" width="270" height="32" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <!-- Vertical Stiffener Plate -->
+  <rect x="178" y="54" width="44" height="96" fill="#162032" stroke="#38BDF8" stroke-width="1.5"/>
+
+  <!-- Weld Beads (Left & Right Fillet Welds) -->
+  <polygon points="154,150 178,126 178,150" fill="#F59E0B" fill-opacity="0.28" stroke="#F59E0B" stroke-width="1.4"/>
+  <polygon points="246,150 222,126 222,150" fill="#F59E0B" fill-opacity="0.28" stroke="#F59E0B" stroke-width="1.4"/>
+
+  <!-- Cyclic Bending Load -->
+  <path d="M132 72H172" stroke="#F59E0B" stroke-width="2"/>
+  <polygon points="170,68 178,72 170,76" fill="#F59E0B"/>
+  <text x="64" y="75" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="8.5">CYCLIC MOMENT</text>
+
+  <!-- Extrapolation Points (0.4t / 1.0t) & Weld Toe Peak -->
+  <circle cx="154" cy="150" r="4.5" fill="#EF4444"/>
+  <circle cx="136" cy="150" r="2.5" fill="#38BDF8"/>
+  <circle cx="114" cy="150" r="2.5" fill="#38BDF8"/>
+  <line x1="154" y1="150" x2="108" y2="122" stroke="#EF4444" stroke-width="1"/>
+  <text x="46" y="114" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="8.5">WELD TOE FATIGUE</text>
+  <text x="46" y="125" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="8">0.4t / 1.0t EXTRAP.</text>
+
+  <!-- Throat Dimension -->
+  <line x1="222" y1="150" x2="234" y2="138" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="256" y="138" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="8.5">WELD THROAT (a)</text>
+</svg>
