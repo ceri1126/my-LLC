@@ -1362,3 +1362,11 @@ p {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Multi-page V2.2: homepage navigation summaries */
+.multipage-summary-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.multipage-summary-card { display: flex; flex-direction: column; align-items: flex-start; gap: .85rem; }
+.multipage-summary-card p { flex: 1; }
+.multipage-summary-card .btn { margin-top: .25rem; white-space: normal; }
+@media (max-width: 900px) { .multipage-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .multipage-summary-grid { grid-template-columns: minmax(0, 1fr); } }

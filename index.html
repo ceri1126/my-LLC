@@ -17,6 +17,14 @@
   <!-- Favicon & Styles (Relative paths for GitHub Pages /my-LLC/ compatibility) -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="css/style.css">
+<script>
+  // Backward compatibility for old single-page URLs.
+  (() => {
+    const routes = {"services": "services.html", "industries": "industries.html", "scenarios": "scenarios.html", "partnerships": "partnerships.html", "about": "about.html", "contact": "contact.html", "engagement": "partnerships.html#engagement", "confidentiality": "about.html#confidentiality", "partnership-cta-btn": "partnerships.html#partnership-cta-btn", "founder-identity": "about.html#founder-identity", "global-collaboration": "about.html#global-collaboration", "contact-form": "contact.html#contact-form", "contact-name": "contact.html#contact-name", "contact-company": "contact.html#contact-company", "contact-email": "contact.html#contact-email", "contact-country": "contact.html#contact-country", "contact-service": "contact.html#contact-service", "contact-timeline": "contact.html#contact-timeline", "contact-overview": "contact.html#contact-overview", "contact-submit-btn": "contact.html#contact-submit-btn", "form-status": "contact.html#form-status"};
+    const key = location.hash.slice(1);
+    if (Object.prototype.hasOwnProperty.call(routes, key)) location.replace(routes[key]);
+  })();
+</script>
 </head>
 <body class="mode-pre-launch" data-page="home">
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -35,7 +43,7 @@
   <!-- Header & Navigation -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand-logo" aria-label="Home">
+      <a href="./" class="brand-logo" aria-label="Home">
         <img src="assets/favicon.svg" alt="" class="brand-icon" width="26" height="26">
         <span data-config="company-name">Independent CAE Advisory</span>
       </a>
@@ -45,26 +53,24 @@
           MENU
         </button>
         <ul class="nav-menu" id="nav-menu">
-          <li><a href="#top" class="nav-link">Home</a></li>
-          <li><a href="#services" class="nav-link">Services</a></li>
-          <li><a href="#industries" class="nav-link">Industries</a></li>
-          <li><a href="#scenarios" class="nav-link">Engineering Scenarios</a></li>
-          <li><a href="#partnerships" class="nav-link">Partnerships</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="./" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="industries.html" class="nav-link">Industries</a></li>
+          <li><a href="scenarios.html" class="nav-link">Engineering Scenarios</a></li>
+          <li><a href="partnerships.html" class="nav-link">Partnerships</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
       </nav>
 
       <div class="header-cta">
-        <a href="#contact" class="btn btn-primary btn-sm" id="header-cta-btn">Launch Status</a>
+        <a href="contact.html" class="btn btn-primary btn-sm" id="header-cta-btn">Launch Status</a>
       </div>
     </div>
   </header>
 
   <main id="main-content">
-
-    <!-- Hero Section -->
-    <section class="section hero" id="top">
+<section class="section hero" id="top">
       <div class="container hero-grid">
         <div class="hero-content">
           <div class="tech-label">Independent Senior-Level Engineering Consulting</div>
@@ -78,8 +84,8 @@
           </p>
 
           <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary" id="hero-primary-cta">Discuss Your Project (Coming Soon)</a>
-            <a href="#services" class="btn btn-secondary">Explore Our Services</a>
+            <a href="contact.html" class="btn btn-primary" id="hero-primary-cta">Discuss Your Project (Coming Soon)</a>
+            <a href="services.html" class="btn btn-secondary">Explore Our Services</a>
           </div>
 
           <div class="hero-pillars" aria-label="Core Positioning Highlights">
@@ -300,664 +306,47 @@
         </div>
       </div>
     </section>
-
-    <!-- Core Services Section (4 Services) -->
-    <section class="section section-alt" id="services">
+    <section class="section section-alt" id="overview">
       <div class="container">
         <div class="section-header">
-          <div class="tech-label">Core Advisory &amp; Validation</div>
-          <h2>Engineering Services</h2>
-          <p>
-            Senior engineering judgment, independent technical scrutiny, and mechanical decision support for hardware programs—built around quality of insight rather than billable modeling hours.
-          </p>
+          <div class="tech-label">Explore Our Practice</div>
+          <h2>Engineering expertise, focused on your next decision.</h2>
+          <p>Explore our planned services, technical focus areas and collaboration approach.</p>
         </div>
-
-        <div class="services-grid">
-          <!-- Service 01 -->
-          <article class="service-card primary">
-            <div class="service-number">SERVICE // 01 &mdash; CORE</div>
-            <h3>Independent Structural CAE Review</h3>
-            <p class="service-summary">
-              Independent evaluation of existing simulation models, engineering reports, and structural analysis methodologies.
-            </p>
-
-            <details class="tech-details" open>
-              <summary>Review Scope</summary>
-              <ul class="service-list">
-                <li>Modeling assumptions and idealizations</li>
-                <li>Boundary conditions and load cases</li>
-                <li>Mesh quality and element formulation</li>
-                <li>Material models and contact definitions</li>
-                <li>Bolted and welded connections</li>
-                <li>Stress, deformation, and structural failure risks</li>
-                <li>Test-to-simulation correlation</li>
-              </ul>
-            </details>
-
-            <details class="tech-details">
-              <summary>Deliverables</summary>
-              <ul class="service-list">
-                <li>Independent technical assessment</li>
-                <li>Prioritized engineering risk findings</li>
-                <li>Actionable recommendations</li>
-                <li>Written engineering review report</li>
-                <li>Technical discussion with client teams</li>
-              </ul>
-            </details>
+        <div class="multipage-summary-grid">
+          <article class="engagement-card multipage-summary-card">
+            <h3>Engineering Services</h3>
+            <p>Independent structural CAE review, mechanical design validation, targeted FEA verification and senior engineering advisory.</p>
+            <a class="btn btn-secondary btn-sm" href="services.html">Explore Engineering Services</a>
           </article>
-
-          <!-- Service 02 -->
-          <article class="service-card">
-            <div class="service-number">SERVICE // 02</div>
-            <h3>Mechanical Design Validation</h3>
-            <p class="service-summary">
-              Senior-level assessment of mechanical designs to identify structural weaknesses, evaluate proposed design changes, and reduce development risks.
-            </p>
-
-            <details class="tech-details" open>
-              <summary>Focus Areas</summary>
-              <ul class="service-list">
-                <li>Structural strength and stiffness</li>
-                <li>Load path assessment</li>
-                <li>Mechanical joint integrity</li>
-                <li>Design optimization recommendations</li>
-                <li>Root-cause investigation</li>
-                <li>Pre-tooling engineering review</li>
-              </ul>
-            </details>
+          <article class="engagement-card multipage-summary-card">
+            <h3>Industry Expertise</h3>
+            <p>Structural CAE expertise for AI servers, data center racks, networking hardware and industrial equipment.</p>
+            <a class="btn btn-secondary btn-sm" href="industries.html">Explore Industry Expertise</a>
           </article>
-
-          <!-- Service 03 -->
-          <article class="service-card">
-            <div class="service-number">SERVICE // 03</div>
-            <h3>Targeted FEA Verification</h3>
-            <p class="service-summary">
-              Focused finite element analysis to investigate specific structural engineering questions and resolve critical design uncertainties.
-            </p>
-
-            <details class="tech-details" open>
-              <summary>Focus Areas</summary>
-              <ul class="service-list">
-                <li>Linear and nonlinear structural analysis</li>
-                <li>Local stress verification</li>
-                <li>Bolted and welded joint assessment</li>
-                <li>Buckling and large deformation</li>
-                <li>Shock and vibration assessment</li>
-                <li>Comparative design evaluation</li>
-              </ul>
-            </details>
-
-            <div class="service-qualification">
-              Simulation execution is subject to project scope, data availability, and appropriate software licensing arrangements.
-            </div>
+          <article class="engagement-card multipage-summary-card">
+            <h3>Engineering Scenarios</h3>
+            <p>Illustrative structural engineering review scenarios, including rack seismic assessment, chassis stiffness, joints and simulation correlation.</p>
+            <a class="btn btn-secondary btn-sm" href="scenarios.html">Explore Engineering Scenarios</a>
           </article>
-
-          <!-- Service 04 -->
-          <article class="service-card">
-            <div class="service-number">SERVICE // 04</div>
-            <h3>Senior Engineering Advisory</h3>
-            <p class="service-summary">
-              Provide experienced engineering judgment and technical guidance to hardware teams requiring senior-level structural expertise without expanding permanent engineering headcount.
-            </p>
-
-            <details class="tech-details" open>
-              <summary>Focus Areas</summary>
-              <ul class="service-list">
-                <li>Technical design reviews</li>
-                <li>Simulation methodology reviews</li>
-                <li>Engineering problem-solving</li>
-                <li>Design trade-off evaluation</li>
-                <li>Supplier simulation report assessment</li>
-                <li>Technical mentoring and engineering decision support</li>
-              </ul>
-            </details>
-
-            <div class="service-qualification">
-              Focused on high-level engineering judgment, risk triage, and technical decision support—not general engineering staffing.
-            </div>
+          <article class="engagement-card multipage-summary-card">
+            <h3>Engineering Partnerships</h3>
+            <p>B2B engineering collaboration, fixed-scope review, senior advisory and subcontracting engagement models.</p>
+            <a class="btn btn-secondary btn-sm" href="partnerships.html">Explore Engineering Partnerships</a>
+          </article>
+          <article class="engagement-card multipage-summary-card">
+            <h3>About the Practice</h3>
+            <p>Independent engineering judgment, hardware development experience, global collaboration and confidentiality principles.</p>
+            <a class="btn btn-secondary btn-sm" href="about.html">Explore About the Practice</a>
+          </article>
+          <article class="engagement-card multipage-summary-card">
+            <h3>Contact &amp; Launch Status</h3>
+            <p>Business launch status and planned non-confidential engineering inquiry process.</p>
+            <a class="btn btn-secondary btn-sm" href="contact.html">Explore Contact &amp; Launch Status</a>
           </article>
         </div>
       </div>
     </section>
-
-    <!-- Industry Expertise -->
-    <section class="section" id="industries">
-      <div class="container">
-        <div class="section-header">
-          <div class="tech-label">Industry Expertise</div>
-          <h2>Hardware Domains</h2>
-          <p>
-            Specialized structural CAE and mechanical validation depth led by high-density AI compute and data center infrastructure, extending across electronic and industrial systems.
-          </p>
-        </div>
-
-        <div class="industry-grid">
-          <article class="industry-card priority">
-            <div class="industry-tag">Primary Focus // 01</div>
-            <h3>AI Servers &amp; High-Performance Computing</h3>
-            <ul class="service-list">
-              <li>High-density server chassis</li>
-              <li>GPU server structural systems</li>
-              <li>Mechanical packaging</li>
-              <li>Structural stiffness and deformation</li>
-              <li>Mechanical interface assessment</li>
-            </ul>
-          </article>
-
-          <article class="industry-card priority">
-            <div class="industry-tag">Core Infrastructure // 02</div>
-            <h3>Data Center Racks &amp; Infrastructure</h3>
-            <ul class="service-list">
-              <li>Rack-level structural integrity</li>
-              <li>Seismic design assessment</li>
-              <li>Transportation shock and vibration</li>
-              <li>Rack stiffness and load distribution</li>
-              <li>Bolted and welded structural assemblies</li>
-            </ul>
-          </article>
-
-          <article class="industry-card">
-            <div class="industry-tag">Electronics // 03</div>
-            <h3>Networking &amp; Electronic Hardware</h3>
-            <ul class="service-list">
-              <li>Network switch enclosures</li>
-              <li>Electronic equipment chassis</li>
-              <li>PCB support structures</li>
-              <li>Mechanical shock and vibration</li>
-              <li>Connector alignment and retention</li>
-            </ul>
-          </article>
-
-          <article class="industry-card">
-            <div class="industry-tag">Mechanical Systems // 04</div>
-            <h3>Industrial &amp; Mechanical Equipment</h3>
-            <ul class="service-list">
-              <li>Structural frames</li>
-              <li>Mechanical assemblies</li>
-              <li>Welded structures</li>
-              <li>Bolted connections</li>
-              <li>Complex load-bearing components</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="industry-note">
-          <strong>Experience Disclosure:</strong> Domain expertise reflects the founder&rsquo;s prior professional engineering background in mechanical and electronic hardware programs and is distinct from completed commercial engagements of this newly forming practice.
-        </div>
-      </div>
-    </section>
-
-    <!-- Representative Engineering Scenarios -->
-    <section class="section section-alt" id="scenarios">
-      <div class="container">
-        <div class="section-header">
-          <div class="tech-label">Technical Case Frameworks</div>
-          <h2>Representative Engineering Scenarios</h2>
-          <p>
-            Structured examples of recurring structural CAE challenges and how independent engineering review supports sound design decisions.
-          </p>
-        </div>
-
-        <div class="scenarios-notice" role="note">
-          <strong>Illustrative Scenarios Notice:</strong> These six engineering scenarios are representative technical case frameworks designed to illustrate our review approach and expected deliverables. They do not represent completed commercial client projects or claimed historical metrics.
-        </div>
-
-        <div class="scenarios-grid">
-          <!-- Scenario 1 -->
-          <article class="scenario-card">
-            <figure class="scenario-figure">
-              <img src="assets/scenario-rack.svg" alt="Schematic of a data center rack undergoing seismic lateral sway and base anchor shear assessment" width="400" height="220" loading="lazy">
-              <figcaption>Illustrative engineering visualization</figcaption>
-            </figure>
-            <div class="scenario-body">
-              <div class="scenario-num">SCENARIO // 01</div>
-              <h3>Data Center Rack Structural &amp; Seismic Assessment</h3>
-              <p class="scenario-challenge">
-                <strong>Engineering Challenge:</strong> High-mass rack frames carrying dense compute payloads risk excessive lateral drift, caster or anchor overload, and joint yield during seismic events or transit shock.
-              </p>
-              <details class="tech-details">
-                <summary>Methodology &amp; Deliverables</summary>
-                <div class="scenario-block-label">Review Approach</div>
-                <p class="scenario-detail-text">Audit center-of-gravity modeling, bolted gusset stiffness representations, base anchor boundary conditions, and dynamic response spectrum or shock inputs.</p>
-                <div class="scenario-block-label">Expected Deliverables</div>
-                <p class="scenario-detail-text">Assessment of critical load paths, prioritized bracing or anchor recommendations, and written technical review report.</p>
-                <div class="scenario-block-label">Engineering Value</div>
-                <p class="scenario-detail-text">Identifies rack stiffness bottlenecks and anchor risks prior to full-scale shake-table or transit certification testing.</p>
-              </details>
-            </div>
-          </article>
-
-          <!-- Scenario 2 -->
-          <article class="scenario-card">
-            <figure class="scenario-figure">
-              <img src="assets/scenario-ai-chassis.svg" alt="Schematic of an AI server chassis showing mid-span rail deflection and PCB clearance evaluation" width="400" height="220" loading="lazy">
-              <figcaption>Illustrative engineering visualization</figcaption>
-            </figure>
-            <div class="scenario-body">
-              <div class="scenario-num">SCENARIO // 02</div>
-              <h3>AI Server Chassis Stiffness Evaluation</h3>
-              <p class="scenario-challenge">
-                <strong>Engineering Challenge:</strong> Heavy GPU accelerators, liquid-cooling manifolds, and heatsinks induce chassis sagging, slide-rail binding, and blind-mate connector misalignment.
-              </p>
-              <details class="tech-details">
-                <summary>Methodology &amp; Deliverables</summary>
-                <div class="scenario-block-label">Review Approach</div>
-                <p class="scenario-detail-text">Inspect sheet-metal contact definitions, fastener stiffness idealizations, payload mass distribution, and rail support boundary constraints.</p>
-                <div class="scenario-block-label">Expected Deliverables</div>
-                <p class="scenario-detail-text">Deflection margin evaluation, localized stiffener or rib geometry guidance, and PCB strain risk triage.</p>
-                <div class="scenario-block-label">Engineering Value</div>
-                <p class="scenario-detail-text">Targets structural reinforcement precisely where stiffness is lost before committing to hard sheet-metal stamping tools.</p>
-              </details>
-            </div>
-          </article>
-
-          <!-- Scenario 3 -->
-          <article class="scenario-card">
-            <figure class="scenario-figure">
-              <img src="assets/scenario-bolted-joint.svg" alt="Cross-section schematic of a bolted joint illustrating preload, compression cone, and interface separation" width="400" height="220" loading="lazy">
-              <figcaption>Illustrative engineering visualization</figcaption>
-            </figure>
-            <div class="scenario-body">
-              <div class="scenario-num">SCENARIO // 03</div>
-              <h3>Bolted Joint Integrity Review</h3>
-              <p class="scenario-challenge">
-                <strong>Engineering Challenge:</strong> Simplified rigid-link fastener models in system-level FEA can mask bolt overload, prying magnification, clamp-load loss, and joint slip.
-              </p>
-              <details class="tech-details">
-                <summary>Methodology &amp; Deliverables</summary>
-                <div class="scenario-block-label">Review Approach</div>
-                <p class="scenario-detail-text">Evaluate fastener preload sequencing, frictional contact behavior, eccentric prying ratios, and thread engagement vs. parent material bearing strength.</p>
-                <div class="scenario-block-label">Expected Deliverables</div>
-                <p class="scenario-detail-text">Bolt load-extraction review, joint separation risk ranking, and fastener sizing or torque specification recommendations.</p>
-                <div class="scenario-block-label">Engineering Value</div>
-                <p class="scenario-detail-text">Prevents false confidence from over-constrained joint models and reduces field loosening or fatigue failure risks.</p>
-              </details>
-            </div>
-          </article>
-
-          <!-- Scenario 4 -->
-          <article class="scenario-card">
-            <figure class="scenario-figure">
-              <img src="assets/scenario-welded-structure.svg" alt="Schematic of a fillet welded T-joint illustrating weld throat and structural stress extrapolation" width="400" height="220" loading="lazy">
-              <figcaption>Illustrative engineering visualization</figcaption>
-            </figure>
-            <div class="scenario-body">
-              <div class="scenario-num">SCENARIO // 04</div>
-              <h3>Welded Structure Assessment</h3>
-              <p class="scenario-challenge">
-                <strong>Engineering Challenge:</strong> Naive mesh refinement at sharp weld toes produces artificial stress singularities that obscure actual static strength and cyclic fatigue life.
-              </p>
-              <details class="tech-details">
-                <summary>Methodology &amp; Deliverables</summary>
-                <div class="scenario-block-label">Review Approach</div>
-                <p class="scenario-detail-text">Review weld representation strategy (shell vs. solid throat), structural hot-spot stress extrapolation, weld intermittency, and load transfer symmetry.</p>
-                <div class="scenario-block-label">Expected Deliverables</div>
-                <p class="scenario-detail-text">Independent weld criticality ranking, weld detail modification advice, and clear separation of mesh artifacts from true structural risks.</p>
-                <div class="scenario-block-label">Engineering Value</div>
-                <p class="scenario-detail-text">Avoids unnecessary over-welding or warping while focusing fabrication controls on fatigue-critical seams.</p>
-              </details>
-            </div>
-          </article>
-
-          <!-- Scenario 5 -->
-          <article class="scenario-card">
-            <figure class="scenario-figure">
-              <img src="assets/scenario-nonlinear.svg" alt="Schematic of nonlinear structural buckling mode shape and load-displacement equilibrium curve" width="400" height="220" loading="lazy">
-              <figcaption>Illustrative engineering visualization</figcaption>
-            </figure>
-            <div class="scenario-body">
-              <div class="scenario-num">SCENARIO // 05</div>
-              <h3>Nonlinear Structural Failure Investigation</h3>
-              <p class="scenario-challenge">
-                <strong>Engineering Challenge:</strong> Linear static analysis fails to capture thin-wall buckling, geometric snap-through, material plasticity, and large-displacement contact shifting.
-              </p>
-              <details class="tech-details">
-                <summary>Methodology &amp; Deliverables</summary>
-                <div class="scenario-block-label">Review Approach</div>
-                <p class="scenario-detail-text">Examine nonlinear solver controls, imperfection sensitivity, plasticity curves, and contact stabilization to pinpoint true collapse mechanisms.</p>
-                <div class="scenario-block-label">Expected Deliverables</div>
-                <p class="scenario-detail-text">Root-cause failure mechanism brief, sensitivity assessment, and targeted redesign validation checklist.</p>
-                <div class="scenario-block-label">Engineering Value</div>
-                <p class="scenario-detail-text">Resolves unexpected prototype failures by uncovering nonlinear instability modes overlooked in linear studies.</p>
-              </details>
-            </div>
-          </article>
-
-          <!-- Scenario 6 -->
-          <article class="scenario-card">
-            <figure class="scenario-figure">
-              <img src="assets/scenario-correlation.svg" alt="Overlay graph comparing laboratory sensor test data with initial and calibrated FEA predictions" width="400" height="220" loading="lazy">
-              <figcaption>Illustrative engineering visualization</figcaption>
-            </figure>
-            <div class="scenario-body">
-              <div class="scenario-num">SCENARIO // 06</div>
-              <h3>Test-to-Simulation Correlation</h3>
-              <p class="scenario-challenge">
-                <strong>Engineering Challenge:</strong> Physical vibration, shock, or static load tests diverge from pre-test FEA predictions in resonant frequency, stiffness, or local strain.
-              </p>
-              <details class="tech-details">
-                <summary>Methodology &amp; Deliverables</summary>
-                <div class="scenario-block-label">Review Approach</div>
-                <p class="scenario-detail-text">Compare test fixture compliance, boundary clamping, damping assumptions, and gauge orientation against numerical model definitions.</p>
-                <div class="scenario-block-label">Expected Deliverables</div>
-                <p class="scenario-detail-text">Discrepancy diagnosis report, recommended model calibration parameters, and correlation verification plan.</p>
-                <div class="scenario-block-label">Engineering Value</div>
-                <p class="scenario-detail-text">Transforms mismatched simulation models into trustworthy predictive tools for subsequent design iterations.</p>
-              </details>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Flexible Engagement Models -->
-    <section class="section" id="engagement">
-      <div class="container">
-        <div class="section-header">
-          <div class="tech-label">Commercial Structure</div>
-          <h2>Flexible Engagement Models</h2>
-          <p>
-            Structured collaboration frameworks tailored to engineering milestones, internal team capacity, and project confidentiality requirements.
-          </p>
-        </div>
-
-        <div class="engagement-grid">
-          <article class="engagement-card">
-            <div class="engagement-code">MODEL // 01</div>
-            <h3>Fixed-Scope Engineering Review</h3>
-            <p>Clearly defined engineering review projects with agreed deliverables, scope, and schedule.</p>
-          </article>
-
-          <article class="engagement-card">
-            <div class="engagement-code">MODEL // 02</div>
-            <h3>On-Demand Senior Engineering Advisory</h3>
-            <p>Access senior engineering expertise for specific technical questions, design reviews, or engineering decisions.</p>
-          </article>
-
-          <article class="engagement-card">
-            <div class="engagement-code">MODEL // 03</div>
-            <h3>Ongoing Engineering Retainer</h3>
-            <p>Flexible ongoing technical support for organizations requiring recurring structural engineering expertise.</p>
-          </article>
-
-          <article class="engagement-card">
-            <div class="engagement-code">MODEL // 04</div>
-            <h3>B2B Engineering Subcontracting</h3>
-            <p>Independent engineering consulting and technical subcontracting support for engineering service providers, consulting firms, and hardware development organizations.</p>
-          </article>
-        </div>
-
-        <div class="engagement-terms-note">
-          Project scope, deliverables, schedule, and commercial terms are defined individually based on each client&rsquo;s requirements.
-        </div>
-      </div>
-    </section>
-
-    <!-- Engineering Partnerships -->
-    <section class="section section-alt" id="partnerships">
-      <div class="container">
-        <div class="partnership-box">
-          <div class="partnership-content">
-            <div class="tech-label">B2B Collaboration</div>
-            <h2>Your Independent Engineering Partner</h2>
-            <p>
-              We welcome B2B collaboration with engineering consulting firms, product development companies, and technical service providers seeking independent structural CAE expertise and senior-level engineering support.
-            </p>
-            <p>
-              We can support your engineering organization through clearly defined subcontracting engagements, independent technical reviews, and remote engineering collaboration.
-            </p>
-            <div class="partnership-cta">
-              <a href="#contact" class="btn btn-primary" id="partnership-cta-btn">Explore a B2B Partnership</a>
-            </div>
-          </div>
-
-          <div class="partner-types-box">
-            <h3>Partner Organizations</h3>
-            <ul class="service-list">
-              <li>Engineering Consulting Firms</li>
-              <li>Engineering Service Providers</li>
-              <li>Product Development Companies</li>
-              <li>Hardware Design Firms</li>
-              <li>Engineering Project Intermediaries</li>
-              <li>OEM and ODM Engineering Teams</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About the Practice & Global Collaboration -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-header">
-          <div class="tech-label">About the Practice</div>
-          <h2>Built on Engineering Experience. Driven by Independent Judgment.</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-narrative">
-            <p>
-              Our practice is founded on extensive professional experience in structural CAE, complex mechanical systems, and high-performance electronic hardware development.
-            </p>
-            <p>
-              We believe the true value of engineering simulation lies not only in generating numerical results, but in understanding their physical meaning, identifying limitations, and translating findings into practical engineering decisions.
-            </p>
-            <p>
-              Our approach combines structural mechanics, numerical simulation expertise, and practical hardware development experience to provide independent, technically grounded engineering recommendations.
-            </p>
-
-            <div class="founder-meta-box" id="founder-identity">
-              Founder &amp; Principal Engineer details will be published upon commercial launch.
-            </div>
-          </div>
-
-          <div class="competencies-grid">
-            <div class="competency-tile">
-              <h4>Senior Structural CAE Expertise</h4>
-              <p>Deep technical familiarity with model formulation, boundary fidelity, and structural failure diagnostics.</p>
-            </div>
-            <div class="competency-tile">
-              <h4>Complex Hardware Development Experience</h4>
-              <p>Practical insight into sheet-metal assemblies, high-mass enclosures, and electronic packaging.</p>
-            </div>
-            <div class="competency-tile">
-              <h4>Nonlinear Structural Mechanics</h4>
-              <p>Evaluating contact shifting, bolted preloads, large deflection, and post-buckling behavior.</p>
-            </div>
-            <div class="competency-tile">
-              <h4>Engineering Risk Assessment</h4>
-              <p>Separating genuine physical vulnerabilities from numerical mesh artifacts or benign hotspots.</p>
-            </div>
-            <div class="competency-tile">
-              <h4>Cross-Border Technical Collaboration</h4>
-              <p>Clear technical communication bridging hardware teams across North America, Europe, and Asia.</p>
-            </div>
-            <div class="competency-tile">
-              <h4>Simulation-to-Design Decision Support</h4>
-              <p>Translating complex CAE outcomes into direct, actionable mechanical design modifications.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Global Engineering Collaboration -->
-        <div class="collaboration-card" id="global-collaboration">
-          <div>
-            <div class="tech-label" style="margin-bottom: 0.75rem;">Remote Operating Model</div>
-            <h3 style="margin-bottom: 0.65rem;">Global Engineering Collaboration</h3>
-            <p class="only-prelaunch">
-              We are building an independent engineering consulting practice designed to support hardware organizations across North America, Europe, and Asia. Our remote collaboration model enables clearly defined project execution, efficient technical communication, and structured engineering deliverables across international teams.
-            </p>
-            <p class="only-active">
-              A U.S.-registered engineering consulting company providing independent structural CAE review and mechanical engineering support to clients worldwide, with engineering delivery based in Taiwan.
-            </p>
-          </div>
-          <div class="collaboration-regions" aria-label="Supported Regions">
-            <span class="region-badge">North America</span>
-            <span class="region-badge">Europe</span>
-            <span class="region-badge">Asia</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Confidentiality & Data Security -->
-    <section class="section section-alt" id="confidentiality">
-      <div class="container">
-        <div class="security-panel">
-          <div class="tech-label">Information Handling Principles</div>
-          <h2>Confidentiality Comes First</h2>
-          <p style="max-width: 72ch; margin-top: 0.5rem;">
-            Hardware engineering programs require strict control over technical drawings, simulation models, and product roadmaps. Our planned collaboration framework is built around disciplined confidentiality practices.
-          </p>
-
-          <div class="security-grid">
-            <div class="security-item">
-              <div class="security-idx">01 // NDA</div>
-              <p>Mutual NDA before confidential information exchange</p>
-            </div>
-            <div class="security-item">
-              <div class="security-idx">02 // TRANSFER</div>
-              <p>Agreed secure engineering data transfer methods</p>
-            </div>
-            <div class="security-item">
-              <div class="security-idx">03 // ACCESS</div>
-              <p>Project-specific access and information handling requirements</p>
-            </div>
-            <div class="security-item">
-              <div class="security-idx">04 // PRIVACY</div>
-              <p>No public disclosure of client engineering information without authorization</p>
-            </div>
-            <div class="security-item">
-              <div class="security-idx">05 // IP RIGHTS</div>
-              <p>Clear agreement on intellectual property ownership</p>
-            </div>
-          </div>
-
-          <p class="security-note">
-            Note: These items describe intended contractual and operational data-handling principles for client engagements and do not imply third-party security certifications such as ISO 27001 or SOC 2.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="section-header">
-          <div class="tech-label">Contact &amp; Inquiries</div>
-          <h2>Let&rsquo;s Discuss Your Engineering Challenge</h2>
-          <p>
-            Whether you need an independent simulation review, senior engineering guidance, or a reliable B2B engineering partner, we welcome the opportunity to discuss your requirements.
-          </p>
-        </div>
-
-        <div class="contact-grid">
-          <div class="contact-form-container">
-            <!-- Pre-Launch Status Notice -->
-            <div class="prelaunch-notice-box only-prelaunch" role="status">
-              <div class="prelaunch-notice-title">Business Launch in Preparation &mdash; Intake Not Yet Open</div>
-              <p>
-                This practice is currently in pre-launch preparation and is not yet accepting commercial engineering engagements or project inquiries. The form below displays our planned inquiry workflow and is disabled until official launch.
-              </p>
-            </div>
-
-            <!-- Confidentiality Notice -->
-            <div class="confidentiality-notice" role="note">
-              <div class="notice-title">Confidentiality Notice</div>
-              <p>
-                Please do not submit confidential CAD files, proprietary simulation models, drawings, or sensitive engineering information through this form.
-              </p>
-            </div>
-
-            <form id="contact-form" novalidate>
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="contact-name" class="form-label">Full Name *</label>
-                  <input type="text" id="contact-name" class="form-input" placeholder="Your full name" required>
-                </div>
-                <div class="form-group">
-                  <label for="contact-company" class="form-label">Company / Organization *</label>
-                  <input type="text" id="contact-company" class="form-input" placeholder="Organization name" required>
-                </div>
-              </div>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="contact-email" class="form-label">Business Email *</label>
-                  <input type="email" id="contact-email" class="form-input" placeholder="name@company.com" required>
-                </div>
-                <div class="form-group">
-                  <label for="contact-country" class="form-label">Country / Region</label>
-                  <input type="text" id="contact-country" class="form-input" placeholder="e.g. United States, Germany, Netherlands">
-                </div>
-              </div>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="contact-service" class="form-label">Service of Interest</label>
-                  <select id="contact-service" class="form-select">
-                    <option value="Independent Structural CAE Review">Independent Structural CAE Review</option>
-                    <option value="Mechanical Design Validation">Mechanical Design Validation</option>
-                    <option value="Targeted FEA Verification">Targeted FEA Verification</option>
-                    <option value="Senior Engineering Advisory">Senior Engineering Advisory</option>
-                    <option value="B2B Engineering Partnership">B2B Engineering Partnership</option>
-                    <option value="Other Engineering Inquiry">Other Engineering Inquiry</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="contact-timeline" class="form-label">Expected Project Timeline</label>
-                  <input type="text" id="contact-timeline" class="form-input" placeholder="e.g. Q1 review, 3–4 weeks">
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="contact-overview" class="form-label">Non-Confidential Project Overview *</label>
-                <textarea id="contact-overview" class="form-textarea" placeholder="Briefly describe the hardware category, engineering question, or review scope without including proprietary geometry or confidential data..." required></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-primary" id="contact-submit-btn" style="width: 100%;">
-                Project Intake Opens at Launch
-              </button>
-
-              <div id="form-status" class="form-status" role="alert" aria-live="polite"></div>
-            </form>
-          </div>
-
-          <div class="contact-direct">
-            <h3>Practice Governance &amp; Status</h3>
-            <p>
-              Overview of operational readiness, collaboration model, and business contact channels.
-            </p>
-
-            <div class="info-item">
-              <span class="info-label">Practice Identity</span>
-              <span class="info-value" data-config="company-name">Independent CAE Advisory</span>
-            </div>
-
-            <div class="info-item">
-              <span class="info-label">Operational Status</span>
-              <span class="info-value" data-config="operational-status">Business Launch in Preparation (Pre-Launch)</span>
-            </div>
-
-            <div class="info-item">
-              <span class="info-label">Entity &amp; Registration</span>
-              <span class="info-value" data-config="registration-info">Entity Formation in Preparation</span>
-            </div>
-
-            <div class="info-item">
-              <span class="info-label">Collaboration Model</span>
-              <span class="info-value" data-config="delivery-info">Global Remote Collaboration (North America, Europe &amp; Asia)</span>
-            </div>
-
-            <div class="info-item">
-              <span class="info-label">Direct Business Email</span>
-              <span class="info-value" data-config="contact-email-display">Available Upon Business Launch</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
   </main>
 
   <!-- Footer -->
@@ -977,20 +366,20 @@
         <div>
           <div class="footer-heading">Navigation</div>
           <ul class="footer-links">
-            <li><a href="#services">Engineering Services</a></li>
-            <li><a href="#industries">Industry Expertise</a></li>
-            <li><a href="#scenarios">Engineering Scenarios</a></li>
-            <li><a href="#engagement">Engagement Models</a></li>
-            <li><a href="#partnerships">B2B Partnerships</a></li>
+            <li><a href="services.html">Engineering Services</a></li>
+            <li><a href="industries.html">Industry Expertise</a></li>
+            <li><a href="scenarios.html">Engineering Scenarios</a></li>
+            <li><a href="partnerships.html#engagement">Engagement Models</a></li>
+            <li><a href="partnerships.html">B2B Partnerships</a></li>
           </ul>
         </div>
 
         <div>
           <div class="footer-heading">Practice &amp; Legal</div>
           <ul class="footer-links">
-            <li><a href="#about">About the Practice</a></li>
-            <li><a href="#confidentiality">Confidentiality Principles</a></li>
-            <li><a href="#contact">Contact &amp; Status</a></li>
+            <li><a href="about.html">About the Practice</a></li>
+            <li><a href="about.html#confidentiality">Confidentiality Principles</a></li>
+            <li><a href="contact.html">Contact &amp; Status</a></li>
             <li><a href="privacy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms &amp; Practice Disclaimer</a></li>
           </ul>

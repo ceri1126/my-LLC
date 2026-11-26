@@ -146,38 +146,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 4. Active Navigation Highlighting via IntersectionObserver
-  const sections = document.querySelectorAll('section[id]');
-  const navItems = document.querySelectorAll('.nav-link');
-
-  if ('IntersectionObserver' in window && sections.length > 0 && navItems.length > 0) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const currentId = entry.target.getAttribute('id');
-          navItems.forEach((link) => {
-            link.classList.toggle('active', link.getAttribute('href') === `#${currentId}`);
-          });
-        }
-      });
-    }, {
-      root: null,
-      rootMargin: '-22% 0px -68% 0px',
-      threshold: 0
-    });
-
-    sections.forEach((section) => observer.observe(section));
-  }
-
-  // 5. Partnership CTA Pre-Selection
-  const partnershipCta = document.getElementById('partnership-cta-btn');
+  // 4. Current-page navigation is rendered in the HTML (aria-current).
+  // 5. Restore partnership service selection across page navigation.
   const serviceSelect = document.getElementById('contact-service');
-  if (partnershipCta && serviceSelect) {
-    partnershipCta.addEventListener('click', () => {
-      serviceSelect.value = 'B2B Engineering Partnership';
-    });
+  if (serviceSelect && new URLSearchParams(window.location.search).get('service') === 'partnership') {
+    const option = Array.from(serviceSelect.options).find(o => o.value === 'B2B Engineering Partnership');
+    if (option) serviceSelect.value = option.value;
   }
-
   // 6. Contact Form Mode Configuration & Honest Submission Handling
   const contactForm = document.getElementById('contact-form');
   const formStatus = document.getElementById('form-status');

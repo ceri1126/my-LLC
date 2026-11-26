@@ -72,3 +72,8 @@ Edit **`js/site-config.js`**:
 2. Fill in confirmed `companyName`, `founderName`, `registrationState`, `domain`, and `contactEmail`
 3. Optionally configure `formEndpoint` (e.g. Formspree or Cloudflare Worker URL) for direct web-form submission
 4. Update canonical URLs in `index.html`, `privacy.html`, `terms.html`, `robots.txt`, and `sitemap.xml` once your custom domain is active.
+
+
+## Multi-page navigation (V2.2)
+
+Home links to six dedicated static HTML pages: services, industries, scenarios, partnerships, about and contact. Engagement models remain on Partnerships; confidentiality principles remain on About. The same CSS, site configuration and main script are shared. The site remains compatible with GitHub Pages project paths.
